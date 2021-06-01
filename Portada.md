@@ -1,10 +1,10 @@
-#Universidad de Costa Rica
+# Universidad de Costa Rica
 
-##Estudiante: 
+## Estudiante: 
 
 Beatriz Leiva B53820
 
-##Profesor: 
+## Profesor: 
 Antonio Gonzáles Torres.
 
 
