@@ -1,8 +1,9 @@
 # Universidad de Costa Rica
 
-## Estudiante: 
+## Estudiantes: 
 
 Beatriz Leiva B53820
+David Aguilera 
 
 ## Profesor: 
 Antonio Gonzáles Torres.
